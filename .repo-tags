@@ -1,0 +1,9 @@
+# What this repository is, for tools and agents that work across repos.
+# One tag per line: lowercase letters, digits and hyphens. "#" starts a comment.
+#
+#   game, tool, app   What kind of project it is.
+#   archived          Not being worked on. Launchers bury it; agents change it
+#                     only when asked to.
+
+game
+stage:public
